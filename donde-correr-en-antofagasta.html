@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Social Run Antofa">
+<meta property="og:title" content="Dónde correr en Antofagasta, ruta frente al mar">
+<meta property="og:description" content="Ruta para correr por el borde costero sur de Antofagasta, con mapa y dónde dar la vuelta para hacer 3K, 5K, 8K, 10K o 15K.">
+<meta property="og:url" content="https://socialrunantofa.cl/donde-correr-en-antofagasta.html">
+<meta property="og:image" content="https://socialrunantofa.cl/img/vista-previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_CL">
+<meta name="twitter:card" content="summary_large_image">
+<title>Dónde correr en Antofagasta, ruta frente al mar | Social Run Antofa</title>
+<link rel="canonical" href="https://socialrunantofa.cl/donde-correr-en-antofagasta.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Dónde correr en Antofagasta, ruta frente al mar", "description": "Ruta para correr por el borde costero sur de Antofagasta, con mapa y dónde dar la vuelta para hacer 3K, 5K, 8K, 10K o 15K.", "url": "https://socialrunantofa.cl/donde-correr-en-antofagasta.html", "mainEntityOfPage": "https://socialrunantofa.cl/donde-correr-en-antofagasta.html", "image": "https://socialrunantofa.cl/img/grupo.jpg", "datePublished": "2026-12-17", "inLanguage": "es-CL", "author": {"@type": "Organization", "name": "Social Run Antofa", "url": "https://socialrunantofa.cl/"}, "publisher": {"@type": "Organization", "name": "Social Run Antofa", "url": "https://socialrunantofa.cl/"}}</script>
+<meta name="description" content="Ruta para correr por el borde costero sur de Antofagasta, con mapa y dónde dar la vuelta para hacer 3K, 5K, 8K, 10K o 15K.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Great+Vibes&family=League+Spartan:wght@700;800&family=Montserrat:wght@800&family=Poppins:wght@400;600;700&display=swap">
+<style>
+  body { margin: 0; }
+  :root {
+    --rosa: #FF77C4;
+    --blanco: #F6F4F5;
+    --fucsia: #E6338F;
+    --fucsia-texto: #C71F76;
+    --ciruela: #3A1830;
+    --rosa-suave: #FFE4F2;
+    --papel: #FFFFFF;
+    --fv-crema: #FDF4DF;
+    --fv-burdeo: #6E1423;
+    --titulo: "League Spartan", "Poppins", system-ui, sans-serif;
+    --texto: "Poppins", system-ui, -apple-system, sans-serif;
+    --mano: "Allura", "Brush Script MT", cursive;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--blanco); color: var(--ciruela); font-family: var(--texto); font-size: 16px; line-height: 1.55; }
+  h1, h2, h3, p, ul, ol, figure { margin: 0; padding: 0; }
+  ul, ol { list-style: none; }
+  a { color: inherit; }
+  a:focus-visible { outline: 3px solid var(--ciruela); outline-offset: 3px; border-radius: 6px; }
+  img { display: block; max-width: 100%; height: auto; }
+  h1, h2 { font-family: var(--titulo); font-weight: 800; line-height: 1; letter-spacing: -.01em; text-wrap: balance; }
+  .ancho { width: 100%; max-width: 1120px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .mano { font-family: var(--mano); font-weight: 400; letter-spacing: 0; }
+  .boton { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 12px 26px; border-radius: 999px; background: var(--fucsia); color: #fff; font-weight: 700; text-decoration: none; transition: transform .18s ease, background .18s ease; }
+  .boton:hover { background: var(--fucsia-texto); transform: translateY(-2px); }
+  .boton.claro { background: #fff; color: var(--fucsia-texto); }
+  .boton.claro:hover { background: var(--rosa-suave); }
+  /* Cabecera */
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--rosa); }
+  .cabecera { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9; background: var(--rosa); }
+  .cabecera .ancho { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 10px; }
+  .cabecera img { height: 58px; width: auto; }
+  .cabecera nav ul { display: flex; flex-wrap: wrap; gap: 6px 26px; }
+  .cabecera nav a { color: #fff; font-family: var(--titulo); font-weight: 800; font-size: 1.1rem; text-decoration: none; }
+  .cabecera nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  /* Entrada */
+  .entrada { background: var(--rosa); color: #fff; }
+  .entrada .ancho { padding-block: 32px 44px; display: grid; gap: 14px; }
+  .entrada h1 { font-size: clamp(3rem, 9vw, 5.6rem); line-height: .92; }
+  .entrada h1 .mano { display: block; font-size: .9em; line-height: 1.05; }
+  .bajada { max-width: 34ch; font-family: var(--titulo); font-weight: 700; font-size: clamp(1.35rem, 2.6vw, 1.7rem); line-height: 1.2; }
+  /* Cierre */
+  .ola { position: absolute; left: 0; width: 100%; height: clamp(44px, 8vw, 110px); display: block; }
+  .cierre { background: var(--rosa); color: #fff; position: relative; }
+  .cierre .ola { top: -1px; fill: var(--fondo-cierre, var(--blanco)); transform: scaleY(-1); }
+  .cierre .ancho { padding-block: clamp(96px, 13vw, 150px) 40px; display: grid; grid-template-columns: 1.2fr .8fr; gap: 32px; align-items: end; }
+  .cierre h2 { font-size: clamp(2.8rem, 8vw, 5.4rem); line-height: .94; }
+  .cierre .boton { margin-top: 26px; }
+  .cierre .firma { display: grid; gap: 10px; justify-items: start; font-weight: 600; }
+  .cierre .firma img { width: min(230px, 62%); height: auto; }
+  .cierre .credito { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; font-weight: 600; border-top: 2px dotted #fff; padding-top: 16px; }
+  .logo-fv { display: inline-flex; align-items: baseline; padding: 10px 19px 12px 18px; border-radius: 12px; background: var(--fv-crema); color: var(--fv-burdeo); font-family: "Montserrat", var(--texto); font-weight: 800; font-size: 1.3rem; line-height: 1.2; letter-spacing: -.02em; text-decoration: none; }
+  .logo-fv span { font-family: "Great Vibes", var(--mano); font-weight: 400; font-size: 1.65em; line-height: 1.2; letter-spacing: 0; margin-left: 2px; padding-right: .12em; }
+  /* Artículo */
+  .articulo { background: var(--papel); padding-block: 0 72px; --fondo-cierre: var(--papel); }
+  .articulo .portada-art { width: 100%; height: clamp(220px, 42vw, 440px); object-fit: cover; object-position: center 62%; }
+  .texto-art { max-width: 680px; margin-inline: auto; padding-inline: 16px; padding-top: 40px; display: grid; gap: 18px; font-size: 1.06rem; }
+  .texto-art h2 { font-size: clamp(1.9rem, 5vw, 2.5rem); margin-top: 22px; color: var(--ciruela); }
+  .texto-art h2 .mano { color: var(--fucsia-texto); font-size: 1.15em; }
+  .texto-art a:not(.boton) { color: var(--fucsia-texto); font-weight: 600; }
+  .volver { font-weight: 600; color: #fff; text-decoration: none; width: fit-content; }
+  .volver:hover { text-decoration: underline; }
+  .datos-art { font-weight: 600; }
+  .llevar { display: grid; gap: 10px; }
+  .llevar li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; align-items: start; }
+  .llevar svg { width: 22px; height: 22px; margin-top: 3px; fill: var(--fucsia); }
+  .destacado { background: var(--rosa-suave); border-radius: 18px; padding: 22px 24px; display: grid; gap: 10px; }
+  .destacado b { font-family: var(--titulo); font-weight: 800; font-size: 1.5rem; line-height: 1.1; color: var(--fucsia-texto); }
+  .punto { display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: center; border: 2px dashed var(--rosa); border-radius: 18px; padding: 18px 20px; }
+  .punto svg { width: 38px; height: 38px; fill: var(--fucsia); }
+  .punto p { font-weight: 600; }
+  @media (max-width: 860px) {
+    .cabecera img { height: 50px; }
+    .cabecera { position: static; }
+    .cabecera .ancho { flex-wrap: wrap; gap: 6px 16px; }
+    .cabecera nav a { font-size: 1rem; }
+    .cierre .ancho { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .boton, .tarjeta-articulo { transition: none; }
+    .boton:hover, .tarjeta-articulo:hover { transform: none; }
+  }
+  .opciones { display: flex; flex-wrap: wrap; gap: 8px; }
+  .opcion { min-height: 44px; padding: 8px 16px; border: 2px solid var(--rosa); border-radius: 999px; background: var(--papel); color: var(--ciruela); font: inherit; font-weight: 600; cursor: pointer; }
+  .opcion[aria-pressed="true"] { background: var(--fucsia); border-color: var(--fucsia); color: #fff; }
+  .opcion:focus-visible, .calc-campo input:focus-visible { outline: 3px solid var(--ciruela); outline-offset: 2px; }
+  .calc-grupo { display: grid; gap: 8px; min-width: 0; }
+  .calc-grupo > b { font-weight: 600; }
+  .resultado { background: var(--rosa-suave); border-radius: 14px; padding: 18px 20px; display: grid; gap: 12px; }
+  .resultado .titulo { font-weight: 600; color: var(--fucsia-texto); }
+  .resultado .valor { font-family: var(--titulo); font-weight: 800; font-size: clamp(2.6rem, 8vw, 4rem); line-height: 1; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+  .nota { font-size: .875rem; }
+  /* Ruta frente al mar */
+  .ruta { margin-top: 20px; }
+  .ruta .intro-ruta { max-width: 62ch; }
+  .ruta-cuerpo { display: grid; grid-template-columns: 1.25fr 1fr; gap: 20px; align-items: start; }
+  .mapa { height: 460px; border-radius: 14px; overflow: hidden; background: var(--rosa-suave); z-index: 0; }
+  .mapa .leaflet-control-attribution { font-size: .7rem; }
+  .vuelta-pin { width: 18px; height: 18px; border-radius: 50%; background: var(--fucsia); border: 3px solid #fff; box-shadow: 0 2px 6px rgba(58, 24, 48, .4); }
+  .hitos { display: grid; gap: 0; counter-reset: none; }
+  .hitos li { display: grid; grid-template-columns: 58px 1fr; gap: 12px; align-items: baseline; padding: 8px 0 8px 18px; border-left: 3px dotted var(--rosa); position: relative; }
+  .hitos li::before { content: ""; position: absolute; left: -7px; top: 15px; width: 11px; height: 11px; border-radius: 50%; background: var(--rosa); }
+  .hitos li.dentro::before { background: var(--fucsia); }
+  .hitos li.fuera { opacity: .4; }
+  .hitos li.giro { background: var(--rosa-suave); border-radius: 0 10px 10px 0; font-weight: 700; color: var(--fucsia-texto); }
+  .hitos li.giro::before { background: var(--fucsia); box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--fucsia); }
+  .hitos b { font-variant-numeric: tabular-nums; font-weight: 700; }
+  @media (max-width: 860px) {
+    .ruta-cuerpo { grid-template-columns: 1fr; }
+    .mapa { height: 340px; }
+  }
+  .ruta.ancho { margin-top: 24px; display: grid; gap: 18px; }
+  .ruta-cuerpo > * { min-width: 0; }
+  .tabla-ruta { overflow-x: auto; }
+  .tabla-ruta table { width: 100%; border-collapse: collapse; }
+  .tabla-ruta th, .tabla-ruta td { padding: 10px 10px 10px 0; text-align: left; border-bottom: 2px dotted var(--rosa); }
+  .tabla-ruta thead th { font-size: .875rem; color: var(--fucsia-texto); }
+</style>
+</head>
+<body>
+<header class="cabecera">
+  <div class="ancho">
+    <a href="index.html" aria-label="Social Run Antofa, ir al inicio"><img src="img/logo-blanco.png" alt="Social Run Antofa" width="580" height="386"></a>
+    <nav aria-label="Secciones">
+      <ul>
+        <li><a href="index.html#historia">Quiénes somos</a></li>
+        <li><a href="index.html#corridas">Corridas</a></li>
+        <li><a href="empresas.html">Empresas</a></li>
+        <li><a href="herramientas.html">Herramientas</a></li>
+        <li><a href="articulos.html">Artículos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="entrada">
+    <div class="ancho">
+      <a class="volver" href="articulos.html">← Artículos</a>
+      <h1>dónde correr <span class="mano">en Antofagasta</span></h1>
+      <p class="bajada">Nuestra ruta frente al mar, con mapa y dónde dar la vuelta según tu distancia.</p>
+    </div>
+  </section>
+  <article class="articulo">
+    <div class="texto-art">
+      <p class="datos-art">Por Social Run Antofa · 3 min de lectura</p>
+      <p>Si buscas dónde correr en Antofagasta, parte por el borde costero sur. Es la ruta que usamos nosotras. Sale entre el Balneario Municipal y el Parque Las Almejas y sigue hacia el sur con el mar al lado. Hasta Playa El Huáscar son casi 8 km de ida, así que sirve igual para tus primeros 3K que para un fondo de 15K.</p>
+      <h2>Elige <span class="mano">tu distancia</span></h2>
+      <p>Las distancias son de ida y vuelta, para que termines en el mismo lugar donde partiste.</p>
+    </div>
+    <div class="ancho ruta" id="ruta">
+        <div class="opciones" role="group" aria-label="Distancia ida y vuelta">
+          <button class="opcion" type="button" data-ruta="3" aria-pressed="false">3K</button>
+          <button class="opcion" type="button" data-ruta="5" aria-pressed="true">5K</button>
+          <button class="opcion" type="button" data-ruta="8" aria-pressed="false">8K</button>
+          <button class="opcion" type="button" data-ruta="10" aria-pressed="false">10K</button>
+          <button class="opcion" type="button" data-ruta="15" aria-pressed="false">15K</button>
+        </div>
+        <div class="ruta-cuerpo">
+          <div class="mapa" id="mapaRuta" role="img" aria-label="Mapa del borde costero sur de Antofagasta con la ruta marcada"></div>
+          <div class="calc-grupo">
+            <div class="resultado" aria-live="polite">
+              <p class="titulo">Da la vuelta en</p>
+              <p class="valor" id="rutaVuelta" style="font-size: clamp(1.8rem, 5vw, 2.4rem)"></p>
+              <p id="rutaDetalle"></p>
+            </div>
+            <ol class="hitos" id="rutaHitos"></ol>
+          </div>
+        </div>
+        <p class="nota">Distancias medidas sobre el mapa de OpenStreetMap, sin GPS. Pueden cambiar unos 100 metros según por dónde vayas.</p>
+    </div>
+    <div class="texto-art">
+      <h2>Dónde <span class="mano">dar la vuelta</span></h2>
+      <div class="tabla-ruta"><table>
+        <thead><tr><th scope="col">Total</th><th scope="col">Da la vuelta en</th><th scope="col">Tiempo a 7 min/km</th></tr></thead>
+        <tbody><tr><th scope="row">3K</th><td>Enjoy y Ruinas de Huanchaca</td><td>21 minutos</td></tr><tr><th scope="row">5K</th><td>Playa del Casino de Suboficiales</td><td>35 minutos</td></tr><tr><th scope="row">8K</th><td>Auto Club</td><td>56 minutos</td></tr><tr><th scope="row">10K</th><td>Poza de los Gringos</td><td>1 hora y 10 minutos</td></tr><tr><th scope="row">15K</th><td>Unos 450 m antes de Playa El Huáscar</td><td>1 hora y 45 minutos</td></tr></tbody>
+      </table></div>
+      <p>Usamos 7 minutos por kilómetro porque es el ritmo de nuestros social runs, uno en el que se puede conversar. Si quieres saber cuánto te demoras tú, prueba la <a href="herramientas.html#ritmo">calculadora de ritmo</a>.</p>
+      <h2>Si estás <span class="mano">empezando</span></h2>
+      <p>Parte por los 3K. Corres hasta el Enjoy y las Ruinas de Huanchaca y te devuelves. Si necesitas caminar, caminas. Cuando esa distancia se te haga cómoda, sigue hasta la Playa del Casino de Suboficiales y ya tienes tus 5K.</p>
+      <h2>Antes <span class="mano">de salir</span></h2>
+      <p>Ponte bloqueador aunque esté nublado, porque el sol de Antofa no perdona. Un jockey y lentes de sol también ayudan. Toma agua antes de partir y lleva una botella si vas por las distancias largas.</p>
+      <h2>Y si no quieres <span class="mano">correr sola?</span></h2>
+      <p>Ven con nosotras. Somos una comunidad de mujeres que corre en Antofagasta casi todos los fines de semana. En <a href="primer-social-run.html">tu primer social run</a> te contamos qué llevar y cómo es.</p>
+      <a class="boton" href="https://www.instagram.com/socialrun.antofa/" target="_blank" rel="noopener" style="width: fit-content">Ver el próximo social run</a>
+    </div>
+  </article>
+</main>
+<footer class="cierre">
+  <svg class="ola" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110H1440V24C1260 76 1080 84 860 52C640 20 470 24 290 58C170 80 80 78 0 54Z"/></svg>
+  <div class="ancho">
+    <div>
+      <h2>Nos vemos en la largada!</h2>
+      <a class="boton claro" href="https://www.instagram.com/socialrun.antofa/" target="_blank" rel="noopener">Síguenos en @socialrun.antofa</a>
+    </div>
+    <div class="firma">
+      <img src="img/logo-blanco.png" alt="Social Run Antofa" width="580" height="386" loading="lazy">
+      <p>Creado por Carlita, Javi, Dei, Dani y Vale</p>
+    </div>
+    <p class="credito">Página web por <a class="logo-fv" href="https://www.instagram.com/factorv.agencia/" target="_blank" rel="noopener" aria-label="Factor V en Instagram">Factor<span>V</span></a></p>
+  </div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+  (() => {
+    const TRAZA = [[-23.67193,-70.40998],[-23.67213,-70.41031],[-23.67238,-70.41018],[-23.67272,-70.41068],[-23.67339,-70.41113],[-23.67332,-70.41116],[-23.67335,-70.41120],[-23.67424,-70.41180],[-23.67438,-70.41174],[-23.67762,-70.41294],[-23.67886,-70.41331],[-23.67899,-70.41341],[-23.68035,-70.41378],[-23.68054,-70.41377],[-23.68101,-70.41388],[-23.68190,-70.41420],[-23.68240,-70.41463],[-23.68562,-70.41769],[-23.68665,-70.41875],[-23.68741,-70.41932],[-23.68833,-70.41985],[-23.68934,-70.42024],[-23.69289,-70.42139],[-23.69527,-70.42179],[-23.69546,-70.42199],[-23.69568,-70.42185],[-23.69581,-70.42185],[-23.69756,-70.42212],[-23.69864,-70.42239],[-23.70026,-70.42300],[-23.70034,-70.42320],[-23.70085,-70.42336],[-23.70102,-70.42325],[-23.70364,-70.42418],[-23.70371,-70.42431],[-23.70416,-70.42447],[-23.70421,-70.42434],[-23.70406,-70.42427],[-23.70413,-70.42412],[-23.70428,-70.42415],[-23.70428,-70.42402],[-23.70503,-70.42415],[-23.70511,-70.42398],[-23.70595,-70.42414],[-23.70669,-70.42436],[-23.70703,-70.42464],[-23.70728,-70.42502],[-23.70921,-70.42992],[-23.70901,-70.43001],[-23.70940,-70.43073],[-23.70982,-70.43122],[-23.71024,-70.43157],[-23.71268,-70.43288],[-23.71551,-70.43371],[-23.71917,-70.43437],[-23.72271,-70.43588],[-23.72360,-70.43617],[-23.72516,-70.43638],[-23.72526,-70.43630],[-23.72731,-70.43688],[-23.72743,-70.43676],[-23.72854,-70.43716],[-23.72859,-70.43723],[-23.72854,-70.43736],[-23.73124,-70.43830],[-23.73314,-70.43907]];
+    const HITOS = [
+      [0, "Punto de encuentro"],
+      [0.73, "Parque Croacia y Grúa Macosa"],
+      [1.22, "Hotel NH"],
+      [1.53, "Enjoy y Ruinas de Huanchaca"],
+      [2.03, "Parque Costero Avenida Ejército"],
+      [2.49, "Playa del Casino de Suboficiales"],
+      [3.76, "Universidad de Antofagasta"],
+      [4.02, "Auto Club"],
+      [4.89, "Poza de los Gringos"],
+      [6.03, "Playa Cúpula"],
+      [7.95, "Playa El Huáscar"]
+    ];
+    const RITMO_SOCIAL = 7;
+    const km = (n) => n.toLocaleString("es-CL", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    const metros = (a, b) => {
+      const r = Math.PI / 180, dLat = (b[0] - a[0]) * r, dLon = (b[1] - a[1]) * r;
+      const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLon / 2) ** 2;
+      return 12742000 * Math.asin(Math.sqrt(h));
+    };
+    const acumulado = [0];
+    for (let i = 1; i < TRAZA.length; i++) acumulado.push(acumulado[i - 1] + metros(TRAZA[i - 1], TRAZA[i]));
+    const escala = HITOS[HITOS.length - 1][0] * 1000 / acumulado[acumulado.length - 1];
+    const tramoHasta = (m) => {
+      const objetivo = m / escala, puntos = [TRAZA[0]];
+      for (let i = 1; i < TRAZA.length; i++) {
+        if (acumulado[i] >= objetivo) {
+          const t = (objetivo - acumulado[i - 1]) / (acumulado[i] - acumulado[i - 1]);
+          puntos.push([TRAZA[i - 1][0] + t * (TRAZA[i][0] - TRAZA[i - 1][0]), TRAZA[i - 1][1] + t * (TRAZA[i][1] - TRAZA[i - 1][1])]);
+          return puntos;
+        }
+        puntos.push(TRAZA[i]);
+      }
+      return puntos;
+    };
+    const ubicar = (kmHito) => tramoHasta(kmHito * 1000).pop();
+
+    const vuelta = document.getElementById("rutaVuelta");
+    const detalle = document.getElementById("rutaDetalle");
+    const lista = document.getElementById("rutaHitos");
+    const botones = document.querySelectorAll("[data-ruta]");
+    let mapa = null, tramo = null, pin = null;
+
+    if (window.L) {
+      mapa = L.map("mapaRuta", { scrollWheelZoom: false, zoomControl: true });
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "© OpenStreetMap" }).addTo(mapa);
+      L.polyline(TRAZA, { color: "#FF77C4", weight: 5, opacity: .55 }).addTo(mapa);
+      HITOS.forEach(([k, nombre]) => L.circleMarker(ubicar(k), { radius: 5, color: "#fff", weight: 2, fillColor: "#C71F76", fillOpacity: 1 }).bindTooltip(nombre + ", km " + km(k)).addTo(mapa));
+    } else {
+      document.getElementById("mapaRuta").hidden = true;
+    }
+
+    const elegir = (total) => {
+      const giro = total / 2;
+      const antes = HITOS.reduce((cerca, h) => Math.abs(h[0] - giro) < Math.abs(cerca[0] - giro) ? h : cerca);
+      const diferencia = Math.round((giro - antes[0]) * 1000 / 50) * 50;
+      vuelta.textContent = Math.abs(diferencia) <= 150 ? antes[1] : "unos " + Math.abs(diferencia) + " m " + (diferencia > 0 ? "después de " : "antes de ") + antes[1];
+      const minutos = Math.round(total * RITMO_SOCIAL);
+      const duracion = minutos < 60 ? minutos + " minutos" : Math.floor(minutos / 60) + (minutos < 120 ? " hora" : " horas") + (minutos % 60 ? " y " + (minutos % 60) + " minutos" : "");
+      detalle.textContent = "Vas " + km(giro) + " km de ida y " + km(giro) + " de vuelta. A ritmo social, " + RITMO_SOCIAL + " min/km, son unos " + duracion + ".";
+      lista.innerHTML = "";
+      HITOS.forEach(([k, nombre]) => {
+        const li = document.createElement("li");
+        li.className = nombre === antes[1] ? "giro" : k <= giro ? "dentro" : "fuera";
+        li.innerHTML = "<b>km " + km(k) + "</b><span></span>";
+        li.querySelector("span").textContent = nombre;
+        lista.append(li);
+      });
+      botones.forEach((b) => b.setAttribute("aria-pressed", String(Number(b.dataset.ruta) === total)));
+      if (mapa) {
+        const puntos = tramoHasta(giro * 1000);
+        if (tramo) tramo.remove();
+        if (pin) pin.remove();
+        tramo = L.polyline(puntos, { color: "#E6338F", weight: 6 }).addTo(mapa);
+        pin = L.marker(puntos[puntos.length - 1], { icon: L.divIcon({ className: "", html: '<div class="vuelta-pin"></div>', iconSize: [18, 18] }) }).bindTooltip("Vuelta").addTo(mapa);
+        mapa.fitBounds(tramo.getBounds(), { padding: [30, 30] });
+      }
+    };
+    botones.forEach((b) => b.addEventListener("click", () => elegir(Number(b.dataset.ruta))));
+    document.getElementById("ruta").addEventListener("mostrar", () => {
+      if (!mapa) return;
+      requestAnimationFrame(() => { mapa.invalidateSize(); if (tramo) mapa.fitBounds(tramo.getBounds(), { padding: [30, 30] }); });
+    });
+    elegir(5);
+  })();
+</script>
+</body>
+</html>
